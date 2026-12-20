@@ -213,6 +213,8 @@ address { font-style: normal; }
 .badge--personal { border-color: #6c71c4; color: #5a5fb0; }
 .badge--private { border-color: var(--rule-soft); color: var(--ink-muted); }
 .badge--video { border-color: #dc322f; color: #b52a26; }
+.badge--public { border-color: #268bd2; color: #1d6ca8; }
+.badge--rest { border-color: var(--rule-soft); border-style: dashed; color: var(--ink-muted); }
 
 .videos {
     display: flex;

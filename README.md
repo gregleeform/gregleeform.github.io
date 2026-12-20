@@ -31,7 +31,8 @@ python3 -m http.server 8000
   새 글에는 `<span class="new" title="새 글">N</span>`을 붙이고, 오래되면 떼어 냅니다.
 - **만든 것들** — `#works` 표에서 알맞은 묶음(`tr.group`) 아래에 행을 더합니다.
   상태 표시는 `badge--live`(서비스 중) · `badge--dev`(개발 중) · `badge--personal`(개인용) ·
-  `badge--private`(프라이빗 저장소) · `badge--video`(유튜브) 중에서 고릅니다.
+  `badge--private`(프라이빗 저장소) · `badge--public`(공개 저장소) · `badge--video`(유튜브) ·
+  `badge--rest`(쉬는 중 · 중단, 점선) 중에서 고릅니다.
 - **최종 수정** — 바닥의 `최종 수정: ○○○○년 ○월`을 바꿉니다.
 
 ## 알아 둘 점

@@ -75,7 +75,58 @@
                         </thead>
                         <tbody>
                             <tr class="group">
-                                <th colspan="2">■ 지금 쓸 수 있는 것</th>
+                                <th colspan="2">■ 현장 조사를 돕는 것</th>
+                            </tr>
+                            <tr>
+                                <td class="name">
+                                    <b>pilji</b><br>
+                                    <span class="sub">pilji.kr · v0.7</span><br>
+                                    <span class="badge badge--live">서비스 중</span><span class="badge badge--private">프라이빗 저장소</span>
+                                </td>
+                                <td class="desc">
+                                    <p>지번을 넣으면 그 땅과 주변 필지·건물을 그린 A4 도면을 만들어 줍니다. SVG · PNG · PDF로 저장합니다. 긴 지번 목록을 지도에 펼쳐 어디에 몰려 있는지 보는 답사 묶음 화면과, 드론 비행 구역 표시도 있습니다.</p>
+                                    <p class="stack">JavaScript · Node.js(Express) · Leaflet · proj4 · 브이월드 API</p>
+                                    <p class="links"><a href="https://pilji.kr" target="_blank" rel="noopener noreferrer">사이트 열기</a></p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="name">
+                                    <b>plotscape</b><br>
+                                    <span class="sub">plotscape.kr · v0.10</span><br>
+                                    <span class="badge badge--live">서비스 중</span><span class="badge badge--private">프라이빗 저장소</span>
+                                </td>
+                                <td class="desc">
+                                    <p>현장·드론 사진 위에 pilji 도면을 원근에 맞게 겹쳐 조사 자료용 그림을 만듭니다. 사진의 위치·방향으로 도면을 저절로 놓고(드론 사진은 높이·각도까지), 선·도형·글자·기호를 그려 넣습니다. 계산은 모두 브라우저 안에서 합니다.</p>
+                                    <p class="stack">TypeScript · React · Vite · Zustand · IndexedDB(Dexie) · Tailwind</p>
+                                    <p class="links"><a href="https://www.plotscape.kr" target="_blank" rel="noopener noreferrer">사이트 열기</a>
+                                        · 첫 버전 <a href="https://github.com/gregleeform/landviewer" target="_blank" rel="noopener noreferrer">landviewer</a> (공개 · 보관됨)</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="name">
+                                    <b>길잡이</b><br>
+                                    <span class="badge badge--live">동료들과 쓰는 중</span><span class="badge badge--public">공개 저장소</span>
+                                </td>
+                                <td class="desc">
+                                    <p>필지 목록(엑셀)을 올리면 자차·대중교통·도보별로 방문 순서를 추천해 지도와 표로 보여 줍니다. A4 한 장으로 인쇄하거나 휴대폰 내비 앱으로 한 곳씩 보냅니다. 동료가 만든 앱을 허락받아 이어받아 다듬고 있습니다.</p>
+                                    <p class="stack">TypeScript · Next.js · React · Tailwind · 카카오 지도·길찾기 API</p>
+                                    <p class="links"><a href="https://github.com/gregleeform/survey-route-guide" target="_blank" rel="noopener noreferrer">소스</a> · 원본 <a href="https://github.com/ghdnfl2033-collab/survey-route-guide" target="_blank" rel="noopener noreferrer">ghdnfl2033-collab/survey-route-guide</a></p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="name">
+                                    <b>토지이용계획 캡처</b><br>
+                                    <span class="sub">v0.5</span><br>
+                                    <span class="badge badge--live">윈도우 프로그램</span><span class="badge badge--private">프라이빗 저장소</span>
+                                </td>
+                                <td class="desc">
+                                    <p>주소 목록을 넣으면 토지이음의 토지이용계획 화면을 필지마다 그림(PNG)으로 저장합니다. 설치 없이 실행하고, 엑셀을 끌어다 놓거나 주소를 붙여넣으면 됩니다. 30필지에 45초쯤 걸립니다.</p>
+                                    <p class="stack">C# · .NET Framework 4.8 · WinForms · WebView2</p>
+                                </td>
+                            </tr>
+
+                            <tr class="group">
+                                <th colspan="2">■ 생활에 쓰는 것</th>
                             </tr>
                             <tr>
                                 <td class="name">
@@ -92,54 +143,26 @@
                             </tr>
                             <tr>
                                 <td class="name">
-                                    <b>필지</b><br>
-                                    <span class="sub">pilji.kr</span><br>
-                                    <span class="badge badge--live">서비스 중</span><span class="badge badge--private">프라이빗 저장소</span>
+                                    <b>카메라 야사</b><br>
+                                    <span class="sub">cam-story</span><br>
+                                    <span class="badge badge--live">웹 그림책</span><span class="badge badge--private">프라이빗 저장소</span>
                                 </td>
                                 <td class="desc">
-                                    <p>지번을 넣으면 그 땅과 주변 필지·건물을 그린 A4 도면을 만들어 줍니다. SVG · PNG · PDF로 저장합니다.</p>
-                                    <p class="stack">JavaScript · Node.js(Express) · Leaflet · proj4 · 브이월드 API</p>
-                                    <p class="links"><a href="https://pilji.kr" target="_blank" rel="noopener noreferrer">사이트 열기</a></p>
+                                    <p>렌즈와 카메라에 적힌 숫자(50mm, F1.4, 1/125, ISO 3200)가 무슨 뜻인지 스크롤하며 그림으로 이해하는 웹 그림책입니다. 렌즈편과 물통편 12장. 그림은 모두 SVG로 직접 그렸고, 실제 광학·노출 계산을 따릅니다.</p>
+                                    <p class="stack">TypeScript · React · Vite · SVG · Vitest</p>
+                                    <p class="links"><a href="https://cam-story.vercel.app" target="_blank" rel="noopener noreferrer">바로 보기</a></p>
                                 </td>
                             </tr>
                             <tr>
                                 <td class="name">
-                                    <b>plotscape</b><br>
-                                    <span class="sub">plotscape.kr</span><br>
-                                    <span class="badge badge--live">서비스 중</span><span class="badge badge--private">프라이빗 저장소</span>
+                                    <b>노을 기록</b><br>
+                                    <span class="sub">sunset-hunter</span><br>
+                                    <span class="badge badge--live">웹앱</span><span class="badge badge--private">프라이빗 저장소</span>
                                 </td>
                                 <td class="desc">
-                                    <p>현장·드론 사진 위에 지적도를 원근에 맞게 겹쳐 조사 자료용 그림을 만듭니다.
-                                        사진의 위치·방향 정보로 도면을 저절로 놓고, 계산은 모두 브라우저 안에서 합니다.</p>
-                                    <p class="stack">TypeScript · React · Vite · Zustand · IndexedDB(Dexie) · Tailwind</p>
-                                    <p class="links"><a href="https://www.plotscape.kr" target="_blank" rel="noopener noreferrer">사이트 열기</a>
-                                        · 첫 버전 <a href="https://github.com/gregleeform/landviewer" target="_blank" rel="noopener noreferrer">landviewer</a> (공개 · 보관됨)</p>
-                                </td>
-                            </tr>
-
-                            <tr class="group">
-                                <th colspan="2">■ 만들고 있는 것</th>
-                            </tr>
-                            <tr>
-                                <td class="name">
-                                    <b>JibunToList</b><br>
-                                    <span class="badge badge--dev">개발 중</span><span class="badge badge--private">프라이빗 저장소</span>
-                                </td>
-                                <td class="desc">
-                                    <p>실태조사용 정리 도구. 엑셀의 지번 목록으로 필지별 폴더를 만들고, 항공사진·토지이용계획 캡처를
-                                        지번 이름으로 정리해 넣습니다. 실행 버튼을 누르기 전까지는 디스크에 아무것도 쓰지 않습니다.</p>
-                                    <p class="stack">C# · .NET 10 · WPF(코어 단위 테스트 139개) → React · TypeScript 웹판으로 옮기는 중</p>
-                                </td>
-                            </tr>
-                            <tr>
-                                <td class="name">
-                                    <b>LightDesk</b> <span class="sub">(임시 이름)</span><br>
-                                    <span class="badge badge--dev">개발 중</span><span class="badge badge--private">프라이빗 저장소</span>
-                                </td>
-                                <td class="desc">
-                                    <p>윈도우 11용 오픈소스 사진 보정 앱. 원본은 그대로 두는 비파괴 보정을, 내장 그래픽 노트북에서도
-                                        가볍게 돌리는 것이 목표입니다.</p>
-                                    <p class="stack">C# · .NET 10 · Avalonia · MIT 라이선스</p>
+                                    <p>오늘 해가 언제 지는지, 해가 진 뒤 밝은 하늘이 얼마나 남았는지 카운트다운으로 보여 줍니다. 매직아워의 카메라 설정 출발값과 구름 층도 함께 봅니다. 자체 서버 없이 폰 안에서 동작합니다.</p>
+                                    <p class="stack">TypeScript · React · Vite · Open-Meteo · 홈 화면 앱(PWA)</p>
+                                    <p class="links"><a href="https://sunset-hunter.vercel.app" target="_blank" rel="noopener noreferrer">앱 열기</a></p>
                                 </td>
                             </tr>
 
@@ -153,7 +176,7 @@
                                 </td>
                                 <td class="desc">
                                     <p>한국사능력검정시험 심화 공부용 앱. 틀린 문제를 문항 번호 → 시대 → 키워드 → 사건 순서로 되짚게 하고,
-                                        입력하는 과정이 곧 서브노트가 됩니다.</p>
+                                        입력하는 과정이 곧 서브노트가 됩니다. 시험이 끝난 뒤에도 기록을 쌓으며 쓰고 있습니다.</p>
                                     <p class="stack">TypeScript · React · Zustand · Vitest</p>
                                 </td>
                             </tr>
@@ -164,8 +187,32 @@
                                 </td>
                                 <td class="desc">
                                     <p>월급일부터 다음 월급 전날까지를 한 주기로 보는 가계부. 모든 거래를 적지 않고,
-                                        마감 때 통장 잔액 하나로 이번 주기의 지출을 거꾸로 계산합니다.</p>
+                                        마감 때 통장 잔액 하나로 이번 주기의 지출을 거꾸로 계산합니다. 요일별 지출 히트맵도 있습니다.</p>
                                     <p class="stack">TypeScript · Next.js · PostgreSQL · Drizzle · 아이폰 홈 화면 앱(PWA)</p>
+                                </td>
+                            </tr>
+
+                            <tr class="group">
+                                <th colspan="2">■ 쉬는 것</th>
+                            </tr>
+                            <tr>
+                                <td class="name">
+                                    <b>LightDesk</b> <span class="sub">(임시 이름)</span><br>
+                                    <span class="badge badge--rest">쉬는 중</span><span class="badge badge--private">프라이빗 저장소</span>
+                                </td>
+                                <td class="desc">
+                                    <p>윈도우 11용 오픈소스 사진 보정 앱. 원본은 그대로 두는 비파괴 보정을, 내장 그래픽 노트북에서도 가볍게 돌리는 것이 목표입니다. 곡선·색상 혼합·자르기까지 만들고 쉬고 있습니다.</p>
+                                    <p class="stack">C# · .NET 10 · Avalonia · SkiaSharp · MIT 라이선스</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="name">
+                                    <b>JibunToList</b><br>
+                                    <span class="badge badge--rest">중단</span><span class="badge badge--private">프라이빗 저장소</span>
+                                </td>
+                                <td class="desc">
+                                    <p>엑셀의 지번 목록으로 필지별 폴더를 만들고 캡처 그림을 지번 이름으로 정리해 넣는 도구. 설계와 코어 로직(단위 테스트 139개)까지 만들고 멈췄습니다.</p>
+                                    <p class="stack">C# · .NET 10 · WPF → React · TypeScript</p>
                                 </td>
                             </tr>
 
@@ -259,63 +306,63 @@
                         <tbody>
                             <tr>
                                 <td class="no">12</td>
-                                <td>홈페이지를 새로 꾸몄습니다 <span class="new" title="새 글">N</span></td>
-                                <td class="date">2026.10</td>
+                                <td>홈페이지에 새로 만든 앱들을 더했습니다 <span class="new" title="새 글">N</span></td>
+                                <td class="date">2026.12</td>
                             </tr>
                             <tr>
                                 <td class="no">11</td>
-                                <td>여백 — 글만 남기는 메모장을 만들기 시작했습니다 <span class="new" title="새 글">N</span></td>
-                                <td class="date">2026.10.06</td>
+                                <td>pilji — 드론 비행 구역 표시와 세 단계 화면 <span class="new" title="새 글">N</span></td>
+                                <td class="date">2026.12.20</td>
                             </tr>
                             <tr>
                                 <td class="no">10</td>
-                                <td>paycycle — 월급 주기 가계부를 만들기 시작했습니다</td>
-                                <td class="date">2026.10.04</td>
+                                <td>plotscape v0.10 — 기호·레이어·도구 아이콘 <span class="new" title="새 글">N</span></td>
+                                <td class="date">2026.12.16</td>
                             </tr>
                             <tr>
                                 <td class="no">9</td>
-                                <td>한능검 학습 도우미 — 공부하면서 쓸 앱을 만들었습니다</td>
-                                <td class="date">2026.09.28</td>
+                                <td>길잡이 — 동료의 앱을 이어받아 다듬기 시작했습니다</td>
+                                <td class="date">2026.12.05</td>
                             </tr>
                             <tr>
                                 <td class="no">8</td>
-                                <td>LightDesk — 윈도우용 사진 보정 앱을 시작했습니다</td>
-                                <td class="date">2026.09.25</td>
+                                <td>카메라 야사 — 물통편까지 12장을 모두 공개했습니다</td>
+                                <td class="date">2026.11.20</td>
                             </tr>
                             <tr>
                                 <td class="no">7</td>
-                                <td>plotscape — landviewer를 보관하고 새로 만들기 시작했습니다</td>
-                                <td class="date">2026.09.20</td>
+                                <td>카메라 야사 — 렌즈편을 공개했습니다</td>
+                                <td class="date">2026.11.18</td>
                             </tr>
                             <tr>
                                 <td class="no">6</td>
-                                <td>JibunToList — 설계와 코어 로직을 마치고 웹판으로 옮기기로 했습니다</td>
-                                <td class="date">2026.09.14</td>
+                                <td>plotscape v0.7 — 드론 사진도 저절로 놓입니다</td>
+                                <td class="date">2026.10.24</td>
                             </tr>
                             <tr>
                                 <td class="no">5</td>
-                                <td>필지 — 지번으로 A4 도면을 뽑는 웹 도구를 시작했습니다</td>
-                                <td class="date">2026.09.12</td>
+                                <td>paycycle — 요일별 지출 히트맵을 더했습니다</td>
+                                <td class="date">2026.10.21</td>
                             </tr>
                             <tr>
                                 <td class="no">4</td>
-                                <td>landviewer — 현장 사진 위에 지적도를 겹치는 첫 버전</td>
-                                <td class="date">2025.09.20</td>
+                                <td>노을 기록 — 일몰 카운트다운 웹앱을 시작했습니다</td>
+                                <td class="date">2026.10.18</td>
                             </tr>
                             <tr>
                                 <td class="no">3</td>
-                                <td>자전거길 지도에 자전거 레이어 버튼을 붙였습니다</td>
-                                <td class="date">2024.05.12</td>
+                                <td>pilji — 답사 묶음 화면을 열었습니다</td>
+                                <td class="date">2026.10.17</td>
                             </tr>
                             <tr>
                                 <td class="no">2</td>
-                                <td>지그재그 창문 만들기 영상을 올렸습니다</td>
-                                <td class="date">2020.10.15</td>
+                                <td>토지이용계획 캡처 — 윈도우 프로그램을 시작했습니다</td>
+                                <td class="date">2026.10.16</td>
                             </tr>
                             <tr>
                                 <td class="no">1</td>
-                                <td>돌아가는 건물 만들기 영상을 올렸습니다</td>
-                                <td class="date">2020.10.04</td>
+                                <td>여백 — 글만 남기는 메모장을 만들기 시작했습니다</td>
+                                <td class="date">2026.10.06</td>
                             </tr>
                         </tbody>
                     </table>
@@ -340,7 +387,7 @@
                 <li class="button88"><span class="l l--blue">since</span><span class="r">2024</span></li>
             </ul>
             <p class="colophon">
-                최종 수정: 2026년 10월 · 빌드 도구 없이 HTML과 CSS만으로 만들었습니다.<br>
+                최종 수정: 2026년 12월 · 빌드 도구 없이 HTML과 CSS만으로 만들었습니다.<br>
                 본문 서체: 나눔명조 · <a href="#top">맨 위로</a>
             </p>
         </footer>
